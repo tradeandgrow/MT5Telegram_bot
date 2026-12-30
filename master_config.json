@@ -1,6 +1,6 @@
 {
   "super_admin_chat_ids": [8146742778],
   "codeword": "TGMASTER2026",
-  "hub_url": "",
-  "hub_secret": "TG_HUB_SECRET_2026_CHANGE_ME"
+  "hub_url": "https://mt5-vendor-hub.tradeandgrow-in.workers.dev",
+  "hub_secret": "உங்கள்_Cloudflare_HUB_SECRET"
 }
